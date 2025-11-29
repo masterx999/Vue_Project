@@ -1,0 +1,70 @@
+{
+  "livres": [
+    {
+      "id": 1,
+      "titre": "Le Petit Prince",
+      "auteur": "Antoine de Saint-Exupéry",
+      "isbn": "978-0156012195",
+      "genre": "Fiction",
+      "annee": 1943,
+      "editeur": "Gallimard",
+      "dispo": true,
+      "empruntePar": null,
+      "dateRetour": null
+    },
+    {
+      "id": 2,
+      "titre": "L'Étranger",
+      "auteur": "Albert Camus",
+      "isbn": "978-2070360021",
+      "genre": "Philosophical Fiction",
+      "annee": 1942,
+      "editeur": "Gallimard",
+      "dispo": false,
+      "empruntePar": "Jean Dupont",
+      "dateRetour": "2024-02-15"
+    },
+    {
+      "id": 3,
+      "titre": "Les Misérables",
+      "auteur": "Victor Hugo",
+      "isbn": "978-2070404305",
+      "genre": "Roman",
+      "annee": 1862,
+      "editeur": "A. Lacroix, Verboeckhoven & Cie",
+      "dispo": true,
+      "empruntePar": null,
+      "dateRetour": null
+    }
+  ],
+  "membres": [
+    {
+      "id": 1,
+      "nom": "Dupont",
+      "prenom": "Jean",
+      "email": "jean.dupont@email.com",
+      "telephone": "01 23 45 67 89",
+      "dateAdhesion": "2023-01-15",
+      "livresEmpruntes": 1
+    },
+    {
+      "id": 2,
+      "nom": "Martin",
+      "prenom": "Marie",
+      "email": "marie.martin@email.com",
+      "telephone": "01 34 56 78 90",
+      "dateAdhesion": "2023-03-20",
+      "livresEmpruntes": 0
+    }
+  ],
+  "emprunts": [
+    {
+      "id": 1,
+      "livreId": 2,
+      "membreId": 1,
+      "dateEmprunt": "2024-01-15",
+      "dateRetourPrevue": "2024-02-15",
+      "dateRetour": null
+    }
+  ]
+}
